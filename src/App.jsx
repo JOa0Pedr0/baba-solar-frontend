@@ -1,25 +1,31 @@
 import { useState, useEffect } from 'react';
 import api from './services/api';
+import Header from './components/Header';
+import RankingTable from './components/RankingTable';
 
 function App() {
   const [ranking, setRanking] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    api.get('/solar/ranking/geral?mes=6&ano=2026')
+    const hoje = new Date();
+    const mes = hoje.getMonth() + 1;
+    const ano = hoje.getFullYear();
+
+    api.get(`/solar/ranking/geral?mes=${mes}&ano=${ano}`)
       .then(response => setRanking(response.data))
-      .catch(error => console.error('Erro ao buscar ranking:', error));
+      .catch(error => console.error('Erro ao buscar ranking:', error))
+      .finally(() => setLoading(false));
   }, []);
 
   return (
-    <div>
-      <h1>Ranking Geral</h1>
-      <ul>
-        {ranking.map(atleta => (
-          <li key={atleta.id}>
-            {atleta.nome} — {atleta.pontuacaoTotal} pts
-          </li>
-        ))}
-      </ul>
+    <div style={{ background: '#000', minHeight: '100vh', padding: '2rem', fontFamily: 'Arial' }}>
+      <Header />
+      {loading ? (
+        <p style={{ color: '#888' }}>Carregando ranking...</p>
+      ) : (
+        <RankingTable ranking={ranking} />
+      )}
     </div>
   );
 }
