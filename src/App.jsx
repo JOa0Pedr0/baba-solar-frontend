@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import api from './services/api';
 import Header from './components/Header';
 import RankingTable from './components/RankingTable';
+import DestaquesCard from './components/DestaquesCard';
 
 function App() {
   const [ranking, setRanking] = useState([]);
@@ -21,6 +22,7 @@ function App() {
   return (
     <div style={{ background: '#000', minHeight: '100vh', padding: '2rem', fontFamily: 'Arial' }}>
       <Header />
+      <DestaquesCard />
       {loading ? (
         <p style={{ color: '#888' }}>Carregando ranking...</p>
       ) : (
