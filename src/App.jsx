@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import RankingPage from './pages/RankingPage';
 import LoginPage from './pages/LoginPage';
 import AdminPage from './pages/AdminPage';
+import CadastroAtletaPage from './pages/CadastroAtletaPage';
 import RotaProtegida from './components/RotaProtegida';
 
 function App() {
@@ -15,6 +16,14 @@ function App() {
           element={
             <RotaProtegida>
               <AdminPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/atletas/novo"
+          element={
+            <RotaProtegida>
+              <CadastroAtletaPage />
             </RotaProtegida>
           }
         />
