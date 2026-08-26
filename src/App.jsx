@@ -7,6 +7,7 @@ import RotaProtegida from './components/RotaProtegida';
 import CadastroRodadaPage from './pages/CadastroRodadaPage';
 import CadastroTimePage from './pages/CadastroTimePage';
 import CadastroPartidaPage from './pages/CadastroPartidaPage';
+import CadastroEventoPage from './pages/CadastroEventoPage';
 
 function App() {
   return (
@@ -51,6 +52,14 @@ function App() {
           element={
             <RotaProtegida>
               <CadastroPartidaPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/eventos/novo"
+          element={
+            <RotaProtegida>
+              <CadastroEventoPage />
             </RotaProtegida>
           }
         />
