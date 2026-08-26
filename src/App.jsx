@@ -4,6 +4,7 @@ import LoginPage from './pages/LoginPage';
 import AdminPage from './pages/AdminPage';
 import CadastroAtletaPage from './pages/CadastroAtletaPage';
 import RotaProtegida from './components/RotaProtegida';
+import CadastroRodadaPage from './pages/CadastroRodadaPage';
 
 function App() {
   return (
@@ -16,6 +17,14 @@ function App() {
           element={
             <RotaProtegida>
               <AdminPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/rodadas/novo"
+          element={
+            <RotaProtegida>
+              <CadastroRodadaPage />
             </RotaProtegida>
           }
         />
