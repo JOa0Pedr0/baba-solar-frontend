@@ -9,6 +9,7 @@ import CadastroTimePage from './pages/CadastroTimePage';
 import CadastroPartidaPage from './pages/CadastroPartidaPage';
 import CadastroEventoPage from './pages/CadastroEventoPage';
 import CadastroPresencaPage from './pages/CadastroPresencaPage';
+import ListaAtletasPage from './pages/ListaAtletasPage';
 
 function App() {
   return (
@@ -69,6 +70,14 @@ function App() {
           element={
             <RotaProtegida>
               <CadastroPresencaPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/atletas"
+          element={
+            <RotaProtegida>
+              <ListaAtletasPage />
             </RotaProtegida>
           }
         />

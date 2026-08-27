@@ -13,6 +13,7 @@ export default function AdminPage() {
     { label: 'Cadastrar Partida', path: '/admin/partidas/novo' },
     { label: 'Registrar Evento', path: '/admin/eventos/novo' },
     { label: 'Registrar Presença', path: '/admin/presencas/novo' },
+    { label: 'Ver Atletas Cadastrados', path: '/admin/atletas' },
   ];
 
   return (
