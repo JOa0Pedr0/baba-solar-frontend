@@ -14,6 +14,7 @@ export default function AdminPage() {
     { label: 'Registrar Evento', path: '/admin/eventos/novo' },
     { label: 'Registrar Presença', path: '/admin/presencas/novo' },
     { label: 'Ver Atletas Cadastrados', path: '/admin/atletas' },
+    { label: 'Ver Rodadas e Campeões', path: '/admin/rodadas' },
   ];
 
   return (

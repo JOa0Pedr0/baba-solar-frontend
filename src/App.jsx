@@ -10,6 +10,7 @@ import CadastroPartidaPage from './pages/CadastroPartidaPage';
 import CadastroEventoPage from './pages/CadastroEventoPage';
 import CadastroPresencaPage from './pages/CadastroPresencaPage';
 import ListaAtletasPage from './pages/ListaAtletasPage';
+import ListaRodadasPage from './pages/ListaRodadasPage';
 
 function App() {
   return (
@@ -78,6 +79,14 @@ function App() {
           element={
             <RotaProtegida>
               <ListaAtletasPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/rodadas"
+          element={
+            <RotaProtegida>
+              <ListaRodadasPage />
             </RotaProtegida>
           }
         />
