@@ -1,16 +1,12 @@
 import { useState, useEffect } from 'react';
 import api from '../services/api';
 
-export default function DestaquesCard() {
+export default function DestaquesCard({ mes, ano }) {
   const [artilheiro, setArtilheiro] = useState(null);
   const [garcom, setGarcom] = useState(null);
   const [indisciplinado, setIndisciplinado] = useState(null);
 
   useEffect(() => {
-    const hoje = new Date();
-    const mes = hoje.getMonth() + 1;
-    const ano = hoje.getFullYear();
-
     api.get(`/solar/ranking/artilharia?mes=${mes}&ano=${ano}`)
       .then(res => setArtilheiro(res.data[0] || null));
 
@@ -19,7 +15,7 @@ export default function DestaquesCard() {
 
     api.get(`/solar/ranking/indisciplinados?mes=${mes}&ano=${ano}`)
       .then(res => setIndisciplinado(res.data[0] || null));
-  }, []);
+  }, [mes, ano]);
 
   return (
     <div style={styles.grid}>
