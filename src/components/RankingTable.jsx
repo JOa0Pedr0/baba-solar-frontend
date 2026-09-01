@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function RankingTable({ ranking }) {
   return (
     <div style={styles.card}>
@@ -17,7 +19,11 @@ export default function RankingTable({ ranking }) {
           {ranking.map((atleta, index) => (
             <tr key={atleta.id}>
               <td style={styles.td}>{index + 1}</td>
-              <td style={styles.td}>{atleta.nome}</td>
+              <td style={styles.td}>
+                <Link to={`/atleta/${atleta.id}`} style={styles.link}>
+                  {atleta.nome}
+                </Link>
+              </td>
               <td style={styles.tdCenter}>{atleta.gols}</td>
               <td style={styles.tdCenter}>{atleta.assistencias}</td>
               <td style={styles.tdCenter}>{atleta.cartoes}</td>
@@ -45,4 +51,5 @@ const styles = {
   thCenter: { color: '#888', fontSize: '12px', textAlign: 'center', padding: '0 8px 8px' },
   td: { color: '#fff', fontSize: '14px', padding: '10px 8px', borderTop: '1px solid #333' },
   tdCenter: { color: '#fff', fontSize: '14px', padding: '10px 8px', borderTop: '1px solid #333', textAlign: 'center' },
+  link: { color: '#fff', textDecoration: 'none' },
 };

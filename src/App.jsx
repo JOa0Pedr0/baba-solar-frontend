@@ -15,6 +15,7 @@ import ArtilhariaPage from './pages/ArtilhariaPage';
 import GarcomPage from './pages/GarcomPage';
 import IndisciplinadoPage from './pages/IndisciplinadoPage';
 import HistoricoPartidasPage from './pages/HistoricoPartidasPage';
+import PerfilAtletaPage from './pages/PerfilAtletaPage';
 function App() {
   return (
     <BrowserRouter>
@@ -104,9 +105,13 @@ function App() {
           {<IndisciplinadoPage />}
         />
         <Route path="/historico"
-         element=
-         {<HistoricoPartidasPage />}
-          />
+          element=
+          {<HistoricoPartidasPage />}
+        />
+        <Route path="/atleta/:id"
+          element=
+          {<PerfilAtletaPage />}
+        />
       </Routes>
     </BrowserRouter>
   );
