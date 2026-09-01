@@ -11,11 +11,13 @@ import CadastroEventoPage from './pages/CadastroEventoPage';
 import CadastroPresencaPage from './pages/CadastroPresencaPage';
 import ListaAtletasPage from './pages/ListaAtletasPage';
 import ListaRodadasPage from './pages/ListaRodadasPage';
-
+import ArtilhariaPage from './pages/ArtilhariaPage';
 function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/" element={<RankingPage />} />
+        <Route path="/artilharia" element={<ArtilhariaPage />} />
         <Route path="/" element={<RankingPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route
