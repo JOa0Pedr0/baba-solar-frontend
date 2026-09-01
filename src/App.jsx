@@ -12,6 +12,8 @@ import CadastroPresencaPage from './pages/CadastroPresencaPage';
 import ListaAtletasPage from './pages/ListaAtletasPage';
 import ListaRodadasPage from './pages/ListaRodadasPage';
 import ArtilhariaPage from './pages/ArtilhariaPage';
+import GarcomPage from './pages/GarcomPage';
+import IndisciplinadoPage from './pages/IndisciplinadoPage';
 function App() {
   return (
     <BrowserRouter>
@@ -91,6 +93,14 @@ function App() {
               <ListaRodadasPage />
             </RotaProtegida>
           }
+        />
+        <Route path="/garcom" element=
+          {<GarcomPage />
+
+          } />
+        <Route path="/indisciplinados"
+          element=
+          {<IndisciplinadoPage />}
         />
       </Routes>
     </BrowserRouter>
