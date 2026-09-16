@@ -15,6 +15,9 @@ export default function AdminPage() {
     { label: 'Registrar Presença', path: '/admin/presencas/novo' },
     { label: 'Ver Atletas Cadastrados', path: '/admin/atletas' },
     { label: 'Ver Rodadas e Campeões', path: '/admin/rodadas' },
+    { label: 'Ver Times Cadastrados', path: '/admin/times' },
+    { label: 'Ver Partidas Cadastradas', path: '/admin/partidas' },
+    { label: 'Ver Presenças Registradas', path: '/admin/presencas' },
   ];
 
   return (

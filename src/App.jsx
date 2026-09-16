@@ -16,6 +16,11 @@ import GarcomPage from './pages/GarcomPage';
 import IndisciplinadoPage from './pages/IndisciplinadoPage';
 import HistoricoPartidasPage from './pages/HistoricoPartidasPage';
 import PerfilAtletaPage from './pages/PerfilAtletaPage';
+import ListaTimesPage from './pages/ListaTimesPage';
+import ListaPartidasPage from './pages/ListaPartidasPage';
+import ListaEventosPage from './pages/ListaEventosPage';
+import ListaPresencasPage from './pages/ListaPresencasPage';
+
 function App() {
   return (
     <BrowserRouter>
@@ -111,6 +116,39 @@ function App() {
         <Route path="/atleta/:id"
           element=
           {<PerfilAtletaPage />}
+        />
+
+        <Route
+          path="/admin/times"
+          element={
+            <RotaProtegida>
+              <ListaTimesPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/partidas"
+          element={
+            <RotaProtegida>
+              <ListaPartidasPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/eventos"
+          element={
+            <RotaProtegida>
+              <ListaEventosPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/presencas"
+          element={
+            <RotaProtegida>
+              <ListaPresencasPage />
+            </RotaProtegida>
+          }
         />
       </Routes>
     </BrowserRouter>
