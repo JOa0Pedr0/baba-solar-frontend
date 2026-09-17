@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import api from '../services/api';
 
 export default function ListaRodadasPage() {
@@ -42,6 +43,9 @@ export default function ListaRodadasPage() {
                     ? `🏆 ${rodada.campeao.time.nome} (${rodada.campeao.pontuacaoTotal} pts)`
                     : 'Sem times cadastrados ainda'}
                 </div>
+                <Link to={`/admin/rodadas/editar/${rodada.id}`} style={styles.editLink}>
+                  Editar
+                </Link>
               </div>
             ))}
           </div>
@@ -64,4 +68,5 @@ const styles = {
   },
   data: { color: '#fff', fontSize: '15px', fontWeight: 500 },
   campeao: { color: '#FFD700', fontSize: '13px', marginTop: '4px' },
+  editLink: { color: '#FFD700', fontSize: '13px', display: 'inline-block', marginTop: '8px', textDecoration: 'none' },
 };

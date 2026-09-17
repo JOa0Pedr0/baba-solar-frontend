@@ -20,6 +20,8 @@ import ListaTimesPage from './pages/ListaTimesPage';
 import ListaPartidasPage from './pages/ListaPartidasPage';
 import ListaEventosPage from './pages/ListaEventosPage';
 import ListaPresencasPage from './pages/ListaPresencasPage';
+import EditarAtletaPage from './pages/EditarAtletaPage';
+import EditarRodadaPage from './pages/EditarRodadaPage';
 
 function App() {
   return (
@@ -147,6 +149,22 @@ function App() {
           element={
             <RotaProtegida>
               <ListaPresencasPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/atletas/editar/:id"
+          element={
+            <RotaProtegida>
+              <EditarAtletaPage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/rodadas/editar/:id"
+          element={
+            <RotaProtegida>
+              <EditarRodadaPage />
             </RotaProtegida>
           }
         />
