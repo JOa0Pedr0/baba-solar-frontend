@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import api from '../services/api';
 
 export default function ListaTimesPage() {
@@ -30,6 +31,9 @@ export default function ListaTimesPage() {
                 <div style={styles.info}>
                   Vitórias: {time.vitorias} · Empates: {time.empates}
                 </div>
+                <Link to={`/admin/times/editar/${time.id}`} style={styles.editLink}>
+                  Editar
+                </Link>
               </div>
             ))}
           </div>
@@ -52,4 +56,5 @@ const styles = {
   },
   nome: { color: '#FFD700', fontSize: '15px', fontWeight: 500 },
   info: { color: '#888', fontSize: '13px', marginTop: '4px' },
+  editLink: { color: '#FFD700', fontSize: '13px', display: 'inline-block', marginTop: '8px', textDecoration: 'none' },
 };
