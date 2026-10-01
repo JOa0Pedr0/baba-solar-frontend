@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import api from '../services/api';
 
 export default function ListaPartidasPage() {
@@ -34,6 +35,9 @@ export default function ListaPartidasPage() {
                 <div style={styles.info}>Rodada: {partida.rodada?.data}</div>
                 <div style={styles.info}>Duração: {partida.duracao}s</div>
                 <div style={styles.resultado}>{resultado(partida)}</div>
+                <Link to={`/admin/partidas/editar/${partida.id}`} style={styles.editLink}>
+                  Editar
+                </Link>
               </div>
             ))}
           </div>
@@ -57,4 +61,5 @@ const styles = {
   confronto: { color: '#fff', fontSize: '15px', fontWeight: 500 },
   info: { color: '#888', fontSize: '13px', marginTop: '4px' },
   resultado: { color: '#FFD700', fontSize: '13px', marginTop: '4px' },
+  editLink: { color: '#FFD700', fontSize: '13px', display: 'inline-block', marginTop: '8px', textDecoration: 'none' },
 };

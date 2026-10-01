@@ -23,6 +23,7 @@ import ListaPresencasPage from './pages/ListaPresencasPage';
 import EditarAtletaPage from './pages/EditarAtletaPage';
 import EditarRodadaPage from './pages/EditarRodadaPage';
 import EditarTimePage from './pages/EditarTimePage';
+import EditarPartidaPage from './pages/EditarPartidaPage';
 
 function App() {
   return (
@@ -174,6 +175,14 @@ function App() {
           element={
             <RotaProtegida>
               <EditarTimePage />
+            </RotaProtegida>
+          }
+        />
+        <Route
+          path="/admin/partidas/editar/:id"
+          element={
+            <RotaProtegida>
+              <EditarPartidaPage />
             </RotaProtegida>
           }
         />
